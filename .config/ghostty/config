@@ -1,8 +1,8 @@
 gtk-titlebar = false
-gtk-adwaita = false
+# gtk-adwaita = false
 shell-integration = fish
 shell-integration-features = true
-hide-mouse-while-typing = true
+mouse-hide-while-typing = true
 
 # cursor styling
 cursor-style = bar
@@ -13,7 +13,7 @@ font-family = JetBrainsMono Nerd Font
 font-size = 10
 
 # general theming
-theme = Eldritch
+theme = catppuccin-mocha.conf
 background-opacity = 0.8
 
 # misc
@@ -21,6 +21,7 @@ link-url = true
 mouse-shift-capture = never
 copy-on-select = true
 desktop-notifications = true
+focus-follows-mouse = true
 
 # keybindings
 keybind = shift+ctrl+r=reload_config
