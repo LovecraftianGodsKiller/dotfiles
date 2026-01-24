@@ -136,6 +136,7 @@ alias ff='fastfetch'
 alias ex='$HOME/.config/fish/extract-archive.sh'
 alias tmod="__NV_PRIME_RENDER_OFFLOAD=1 __VK_LAYER_NV_optimus=Nvidia_only __GLX_VENDOR_LIBRARY_NAME=nvidia /home/kirb/.local/share/Steam/steamapps/common/tModLoader/start-tModLoader.sh"
 alias gungeon="/home/kirb/.applications/launch-gungeon.sh"
+alias zed="zeditor"
 
 # kitty terminal
 alias icat='kitten icat'
@@ -211,6 +212,7 @@ alias egrep='egrep --color=auto'
 alias hw='hwinfo --short'                                   # Hardware Info
 alias big="expac -H M '%m\t%n' | sort -h | nl"              # Sort installed packages according to size in MB
 alias gitpkg='pacman -Q | grep -i "\-git" | wc -l'          # List amount of -git packages
+alias cd='z'
 
 # archives
 alias mktar='tar -cf'
